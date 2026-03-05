@@ -11,7 +11,7 @@ from .generate import run as run_generate
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="fatherlove-subtitles",
+        prog="autosub",
         description="Generate, clean, and burn EN/ZH bilingual subtitles for videos.",
     )
     parser.add_argument("--version", action="version", version=f"%(prog)s {__version__}")

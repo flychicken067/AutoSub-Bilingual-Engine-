@@ -3,7 +3,7 @@ requires = ["setuptools>=69", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "father-love-subtitle-studio"
+name = "autosub-bilingual-engine"
 version = "0.1.0"
 description = "Generate, clean, and burn EN/ZH bilingual subtitles for videos."
 readme = "README.md"
@@ -25,7 +25,7 @@ dev = [
 ]
 
 [project.scripts]
-fatherlove-subtitles = "fatherlove_subtitles.cli:main"
+autosub = "fatherlove_subtitles.cli:main"
 
 [tool.setuptools]
 package-dir = { "" = "src" }

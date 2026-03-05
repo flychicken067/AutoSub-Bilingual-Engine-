@@ -1,4 +1,4 @@
-# Father Love Subtitle Studio
+# AutoSub Bilingual Engine
 
 An open-source Python toolkit for:
 
@@ -8,10 +8,7 @@ An open-source Python toolkit for:
 - Post-cleaning to reduce obvious ASR hallucinations
 - Hard-burn bilingual subtitles into video files with ffmpeg
 
-## Why this project
-
-This repository packages your working pipeline into a reusable, publishable GitHub project.
-It is designed for educational video curation, including fatherhood-themed stories across cultures.
+This repository provides a powerful, automated pipeline for generating and hard-burning bilingual subtitles. It was originally developed as part of Ivan's "AI Startup Chronicle" (specifically for the Father Love Global Education video project) but is designed as a modular engine for any video subtitling needs.
 
 ## Teaching-aligned subtitle standards
 
@@ -50,37 +47,7 @@ pip install -r requirements.txt
 ## CLI usage
 
 ```bash
-fatherlove-subtitles --help
-```
-
-### 1) Generate subtitles
-
-```bash
-fatherlove-subtitles generate \
-  --video-dir ./videos \
-  --pattern "*.mp4" \
-  --model "openai/whisper-base"
-```
-
-Outputs per video:
-
-- `name.en.srt`
-- `name.zh.srt`
-- `name.bilingual.srt`
-- `name.segments.json`
-
-### 2) Clean subtitle segments
-
-```bash
-fatherlove-subtitles clean --video-dir ./videos
-```
-
-Rewrites SRT files from `*.segments.json` using hallucination and repetition filtering.
-
-### 3) Burn subtitles into video
-
-```bash
-fatherlove-subtitles burn \
+autosub burn \
   --video-dir ./videos \
   --pattern "*.mp4" \
   --font "Hiragino Sans GB" \
