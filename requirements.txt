@@ -1,0 +1,4 @@
+deep-translator>=1.11.4,<2
+transformers>=4.39,<5
+torch>=2.2
+openai-whisper

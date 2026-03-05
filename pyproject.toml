@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "father-love-subtitle-studio"
+version = "0.1.0"
+description = "Generate, clean, and burn EN/ZH bilingual subtitles for videos."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Ivan" }
+]
+dependencies = [
+  "deep-translator>=1.11.4,<2",
+  "transformers>=4.39,<5",
+  "torch>=2.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+fatherlove-subtitles = "fatherlove_subtitles.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
